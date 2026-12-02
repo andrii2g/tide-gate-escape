@@ -2,6 +2,12 @@
 
 A one-level desktop puzzle about timing. Cross a 5×5 maze and reach the green exit.
 
+## Screenshots
+
+| Blue gates open at the start | Amber gates open after a wait |
+| --- | --- |
+| ![The player is at the start on turn zero, with blue gates open.](docs/screenshots/blue-gates-open.png) | ![The player is beside the open amber gate on turn five.](docs/screenshots/amber-gates-open.png) |
+
 ## Play
 
 Run from the repository root with Python 3.10 or later and Tkinter available.
